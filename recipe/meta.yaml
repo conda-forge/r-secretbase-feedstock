@@ -1,4 +1,4 @@
-{% set version = "1.3.1" %}
+{% set version = "1.4.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/secretbase_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/secretbase/secretbase_{{ version }}.tar.gz
-  sha256: 0708bb7f715647368f29fafd0f460e5d8e035d5ffc869c9c4b1bfd6553aa0b5f
+  sha256: d2ed260cfcd291cfc6b3410f94e550f1cbca425132e0b95570c9992dd3ef76b4
 
 build:
   number: 0
