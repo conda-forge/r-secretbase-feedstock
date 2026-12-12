@@ -3,7 +3,7 @@
 
 package:
   name: r-secretbase
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d2ed260cfcd291cfc6b3410f94e550f1cbca425132e0b95570c9992dd3ef76b4
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
